@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bank Books</title>
+    <link rel="icon" href="../the-bank-books/img/img cepp.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+   <div class="logo">
+    <img src="../the-bank-books/img/img cepp.png" alt="Logo do CEEP" class="logo-img">
+    <h1>The Bank Books</h1>
+</div>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#trabalhos">Trabalhos</a>
+        <button onclick="abrirModal()">+ Adicionar</button>
+        <button class="btn-login" id="btnLogin" onclick="clicarLogin()">Login</button>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero" id="inicio">
+        <div class="hero-text">
+            <span class="tag">ORGANIZAÇÃO DE TRABALHOS</span>
+
+            <h2>
+                Todos trabalhos.
+                <strong>Em um só lugar.</strong>
+            </h2>
+
+            <p>
+                Armazene, organize e encontre facilmente os trabalhos do ceep
+            </p>
+
+            <button class="btn-principal" onclick="abrirModal()">
+                + Adicionar trabalho
+            </button>
+        </div>
+
+        <div class="hero-card">
+            <div class="folder-icon">📁</div>
+            <h3>Trabalhos</h3>
+            <p>Organizados por categoria.</p>
+
+            <div class="mini-files">
+                <div>📄 TCCs.pdf</div>
+                <div>📄 Mesas.pdf</div>
+                <div>📄 Digital ao Extremo.pdf</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trabalhos-section" id="trabalhos">
+
+        <div class="section-title">
+            <div>
+                <span class="tag">ARQUIVOS</span>
+                <h2>Trabalhos do CEEP</h2>
+            </div>
+
+            <div class="search">
+                🔎
+                <input
+                    type="text"
+                    id="pesquisa"
+                    placeholder="Pesquisar trabalho..."
+                    oninput="mostrarTrabalhos()"
+                >
+            </div>
+        </div>
+
+        <div class="categorias">
+            <button class="categoria ativa" onclick="filtrar('Todos', this)">
+                Todos
+            </button>
+
+            <button class="categoria" onclick="filtrar('TCCs', this)">
+                TCCs
+            </button>
+
+            <button class="categoria" onclick="filtrar('Mesas', this)">
+                Mesas
+            </button>
+
+            <button class="categoria" onclick="filtrar('Digital ao Extremo', this)">
+                Digital ao Extremo
+            </button>
+        </div>
+
+        <div class="cards" id="listaTrabalhos"></div>
+
+    </section>
+
+</main>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <button class="fechar" onclick="fecharModal()">×</button>
+
+        <h2>Adicionar trabalho</h2>
+        <p class="modal-subtitulo">
+            Preencha as informações do trabalho.
+        </p>
+
+        <form id="formTrabalho">
+
+            <label>Título do trabalho</label>
+            <input
+                type="text"
+                id="titulo"
+                placeholder="Ex: Trabalho sobre energia nuclear"
+                required
+            >
+
+            <label>Categoria</label>
+            <select id="materia" required>
+                <option value="">Selecione</option>
+                <option>TCCs</option>
+                <option>Mesas</option>
+                <option>Digital ao Extremo</option>
+            </select>
+
+            <label>Nome do aluno</label>
+            <input
+                type="text"
+                id="aluno"
+                placeholder="Seu nome"
+                required
+            >
+
+            <label>Descrição</label>
+            <textarea
+                id="descricao"
+                placeholder="Descrição do trabalho..."
+                required
+            ></textarea>
+
+            <label>Arquivo</label>
+            <input
+                type="file"
+                id="arquivo"
+                accept=".pdf,.doc,.docx,.ppt,.pptx"
+            >
+
+            <button class="btn-salvar" type="submit">
+                Salvar trabalho
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- MODAL LOGIN -->
+
+<div class="modal" id="modalLogin">
+
+    <div class="modal-content">
+
+        <button class="fechar" onclick="fecharLogin()">×</button>
+
+        <h2>Login</h2>
+        <p class="modal-subtitulo">
+            Entre com sua conta para acessar o sistema.
+        </p>
+
+        <form id="formLogin">
+
+            <label>E-mail</label>
+            <input type="email" id="loginEmail" placeholder="seu@email.com" required>
+
+            <label>Senha</label>
+            <input type="password" id="loginSenha" placeholder="Sua senha" required>
+
+            <p id="loginErro" class="login-erro"></p>
+
+            <button class="btn-salvar" type="submit">Entrar</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2025 The Bank Books — Projeto escolar</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

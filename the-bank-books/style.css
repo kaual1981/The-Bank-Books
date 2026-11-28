@@ -1,0 +1,576 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+/* HEADER */
+
+header {
+    height: 75px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    border-bottom: 1px solid #e7eaf0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+     display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    order: 1;
+    height: 45px;
+    width: auto;
+}
+.logo h1 {
+    order: 2;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #4c5568;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #261bf7;
+}
+
+nav button {
+    border: none;
+    background: #261bf7;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+    max-width: 1150px;
+    margin: auto;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 70px 25px;
+}
+
+.hero-text {
+    max-width: 570px;
+}
+
+.tag {
+    color: #261bf7;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.hero h2 {
+    font-size: 52px;
+    line-height: 1.05;
+    margin: 18px 0;
+}
+
+.hero h2 strong {
+    color: #261bf7;
+    display: block;
+}
+
+.hero p {
+    color: #687286;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.btn-principal {
+    border: none;
+    background: #261bf7;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn-principal:hover,
+nav button:hover,
+.btn-salvar:hover {
+    background:#261bf7;
+}
+
+/* HERO CARD */
+
+.hero-card {
+    background: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(25, 35, 60, 0.1);
+}
+
+.folder-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero-card h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.hero-card p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.mini-files div {
+    background: #f5f6fa;
+    padding: 13px;
+    border-radius: 8px;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+/* TRABALHOS */
+
+.trabalhos-section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 50px 25px 100px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+}
+
+.section-title h2 {
+    margin-top: 8px;
+    font-size: 32px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    padding: 12px 15px;
+    border: 1px solid #e0e3ea;
+    border-radius: 10px;
+}
+
+.search input {
+    border: none;
+    outline: none;
+    width: 230px;
+    font-size: 14px;
+}
+
+/* CATEGORIAS */
+
+.categorias {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.categoria {
+    border: 1px solid #dddfea;
+    background: white;
+    padding: 9px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.categoria.ativa {
+    background: #261bf7;
+    color: white;
+    border-color: #261bf7;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e5e7ed;
+    border-radius: 14px;
+    padding: 22px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(30, 40, 70, 0.08);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.file-icon {
+    font-size: 32px;
+}
+
+.materia {
+    font-size: 11px;
+    font-weight: bold;
+    color: #261bf7;
+    background: #eeeeff;
+    padding: 6px 9px;
+    border-radius: 15px;
+}
+
+.card h3 {
+    margin: 20px 0 8px;
+}
+
+.card p {
+    color: #697386;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.aluno {
+    margin-top: 15px;
+    color: #8a92a2;
+    font-size: 12px;
+}
+
+.btn-arquivo {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+    background: #f0f0ff;
+    color: #261bf7;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.vazio {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px;
+    color: #7a8394;
+}
+
+/* MODAL */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 15, 30, 0.55);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 20;
+    padding: 20px;
+}
+
+.modal.ativo {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    width: 500px;
+    max-width: 100%;
+    padding: 30px;
+    border-radius: 18px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.fechar {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.modal-content h2 {
+    margin-bottom: 5px;
+}
+
+.modal-subtitulo {
+    color: #777f90;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+form label {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    border: 1px solid #dfe2e9;
+    padding: 12px;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+}
+
+form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.btn-salvar {
+    margin-top: 18px;
+    padding: 13px;
+    border: none;
+    background: #261bf7;
+    color: white;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171b2b;
+    color: #aeb4c3;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 800px) {
+
+    header {
+        padding: 0 20px;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .section-title {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search input {
+        width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* LOGIN */
+
+nav .btn-login {
+    background: white;
+    color: #4f46e5;
+    border: 2px solid #4f46e5;
+    padding: 9px 18px;
+}
+
+nav .btn-login:hover {
+    background: #4f46e5;
+    color: white;
+}
+
+.login-erro {
+    color: #dc2626;
+    font-size: 13px;
+    min-height: 16px;
+}
+
+/* ===== MOBILE ===== */
+
+/* tablet: 2 colunas */
+@media (max-width: 1000px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* celular */
+@media (max-width: 600px) {
+
+    header {
+        height: auto;
+        min-height: 64px;
+        padding: 10px 14px;
+        gap: 8px;
+    }
+
+    .logo h1 {
+        font-size: 17px;
+    }
+
+    nav {
+        gap: 6px;
+    }
+
+    nav button,
+    nav .btn-login {
+        padding: 8px 10px;
+        font-size: 12px;
+        border-radius: 8px;
+        white-space: nowrap;
+    }
+
+    nav .btn-login {
+        border-width: 1.5px;
+    }
+
+    .hero {
+        min-height: auto;
+        gap: 30px;
+        padding: 35px 16px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .btn-principal {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .hero-card {
+        padding: 22px;
+    }
+
+    .trabalhos-section {
+        padding: 35px 16px 70px;
+    }
+
+    .section-title h2 {
+        font-size: 26px;
+    }
+
+    /* categorias rolam para o lado em vez de quebrar linha */
+    .categorias {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        margin: 22px -16px;
+        padding: 0 16px 6px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .categoria {
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 10px 16px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+
+    .btn-arquivo {
+        padding: 13px;
+    }
+
+    /* modais ocupam melhor a tela e evitam zoom automático do iPhone */
+    .modal {
+        padding: 12px;
+        align-items: flex-end;
+    }
+
+    .modal-content {
+        padding: 24px 18px;
+        border-radius: 18px 18px 14px 14px;
+        max-height: 92vh;
+    }
+
+    form input,
+    form select,
+    form textarea,
+    .search input {
+        font-size: 16px;
+    }
+
+    .btn-salvar {
+        padding: 15px;
+    }
+}
